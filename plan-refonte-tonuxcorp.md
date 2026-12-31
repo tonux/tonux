@@ -149,7 +149,7 @@ Chaque carte → lien vers une page dédiée
 - Logo + slogan
 - Liens rapides vers toutes les sections
 - Liens sociaux
-- "© 2026 TonuxCorp — Montréal, Canada"
+- "© 2027 TonuxCorp — Dakar,Sénégal | Montréal, Canada"
 
 ---
 

@@ -38,7 +38,7 @@ export function PortfolioPreview() {
         </motion.div>
 
         <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {items.slice(0, 6).map((item, i) => (
+          {items.slice(0, 9).map((item, i) => (
             <motion.a
               key={i}
               href={item.url}
@@ -46,7 +46,7 @@ export function PortfolioPreview() {
               rel="noopener noreferrer"
               initial={{ opacity: 0, y: 20 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
+              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="group card-on-alt block overflow-hidden transition-all duration-300 hover:shadow-sm"
             >
               {/* Thumbnail with favicon */}

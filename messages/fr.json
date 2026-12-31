@@ -155,32 +155,38 @@
       {
         "organization": "SIR FST/UCAD",
         "role": "Formation universitaire",
-        "location": "Dakar, Sénégal"
+        "location": "Dakar, Sénégal",
+        "logo": "/partners/fst-ucad.webp"
       },
       {
         "organization": "Sonatel Academy",
         "role": "Conférences et formations",
-        "location": "Dakar, Sénégal"
+        "location": "Dakar, Sénégal",
+        "logo": "/partners/sonatel-academy.webp"
       },
       {
         "organization": "OpenClassrooms",
         "role": "Mentorat certifié",
-        "location": "À distance"
+        "location": "À distance",
+        "logo": "/partners/openclassrooms.webp"
       },
       {
         "organization": "SpringBoard",
         "role": "Mentorat",
-        "location": "À distance"
+        "location": "À distance",
+        "logo": "/partners/springboard.webp"
       },
       {
         "organization": "Edacy",
         "role": "Formation",
-        "location": "Dakar, Sénégal"
+        "location": "Dakar, Sénégal",
+        "logo": "/partners/edacy.webp"
       },
       {
         "organization": "Force N",
         "role": "Mentorat",
-        "location": "Dakar, Sénégal"
+        "location": "Dakar, Sénégal",
+        "logo": "/partners/force-n.webp"
       }
     ]
   },
@@ -252,6 +258,54 @@
         "url": "https://dropcolis.ca"
       },
       {
+        "title": "CashGui",
+        "description": "Application mobile de finances personnelles pour la zone UEMOA : suivi des comptes et dépenses, budget, épargne et académie financière.",
+        "type": "mobile",
+        "techs": [
+          "Flutter",
+          "Firebase",
+          "Dart"
+        ],
+        "url": "https://cashgui.com",
+        "logo": "/projects/cashgui.svg"
+      },
+      {
+        "title": "CashGui Business",
+        "description": "Devis, factures et suivi des paiements Wave et Orange Money pour les entrepreneurs, avec la marge réelle de chaque projet.",
+        "type": "web",
+        "techs": [
+          "SaaS",
+          "Wave",
+          "Orange Money"
+        ],
+        "url": "https://business.cashgui.com",
+        "logo": "/projects/cashgui-business.svg"
+      },
+      {
+        "title": "eKer",
+        "description": "Plateforme immobilière au Sénégal : achat, vente et location de biens, carte interactive et annuaire d'agents.",
+        "type": "web",
+        "techs": [
+          "Next.js",
+          "Immobilier"
+        ],
+        "url": "https://eker.luxe",
+        "logo": "/projects/eker.svg"
+      },
+      {
+        "title": "eKer Business",
+        "description": "Logiciel de gérance locative pour agences et bailleurs : encaissement des loyers, quittances et relances automatiques.",
+        "type": "web",
+        "techs": [
+          "SaaS",
+          "Wave",
+          "Orange Money",
+          "WhatsApp"
+        ],
+        "url": "https://business.eker.luxe",
+        "logo": "/projects/eker-business.svg"
+      },
+      {
         "title": "People Input / Zamani",
         "description": "Application de mobile money au Niger.",
         "type": "mobile",
@@ -272,18 +326,6 @@
           "PostgreSQL"
         ],
         "url": "https://endagrafsahel.org"
-      },
-      {
-        "title": "Cashgui",
-        "description": "Application mobile de gestion budgétaire.",
-        "type": "mobile",
-        "techs": [
-          "Flutter",
-          "Firebase",
-          "Dart"
-        ],
-        "url": "https://cashgui.com",
-        "logo": "/projects/cashgui.svg"
       },
       {
         "title": "Sembass",
@@ -470,7 +512,7 @@
     "tagline": "Conseil & ingénierie logicielle — Montréal, Canada",
     "links_title": "Liens rapides",
     "social_title": "Suivez-nous",
-    "copyright": "2026 TonuxCorp — Montréal, Canada",
+    "copyright": "2027 TonuxCorp — Dakar,Sénégal | Montréal, Canada",
     "email_display": "projets@tonuxcorp.com"
   },
   "about_page": {

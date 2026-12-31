@@ -4,6 +4,7 @@ import { useTranslations, useLocale } from "next-intl";
 import { motion } from "framer-motion";
 import { MapPin, Clock, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
+import { OrgLogo } from "@/components/ui/OrgLogo";
 
 export function FormationPageContent() {
   const t = useTranslations();
@@ -13,6 +14,7 @@ export function FormationPageContent() {
     organization: string;
     role: string;
     location: string;
+    logo?: string;
   }>;
 
   const programs = t.raw("formation_page.programs") as Array<{
@@ -67,6 +69,7 @@ export function FormationPageContent() {
                 transition={{ delay: 0.1 * i }}
                 className="card p-6 transition-all duration-300 hover:shadow-sm"
               >
+                <OrgLogo src={item.logo} name={item.organization} />
                 <h3 className="text-base font-semibold text-content">
                   {item.organization}
                 </h3>

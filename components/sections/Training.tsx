@@ -5,6 +5,7 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { MapPin, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
+import { OrgLogo } from "@/components/ui/OrgLogo";
 
 export function Training() {
   const t = useTranslations("training");
@@ -16,6 +17,7 @@ export function Training() {
     organization: string;
     role: string;
     location: string;
+    logo?: string;
   }>;
 
   return (
@@ -42,6 +44,7 @@ export function Training() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className="card p-6 transition-all duration-300 hover:shadow-sm"
             >
+              <OrgLogo src={item.logo} name={item.organization} />
               <h3 className="text-base font-semibold text-content">
                 {item.organization}
               </h3>

@@ -155,32 +155,38 @@
       {
         "organization": "SIR FST/UCAD",
         "role": "University training",
-        "location": "Dakar, Senegal"
+        "location": "Dakar, Senegal",
+        "logo": "/partners/fst-ucad.webp"
       },
       {
         "organization": "Sonatel Academy",
         "role": "Talks and training",
-        "location": "Dakar, Senegal"
+        "location": "Dakar, Senegal",
+        "logo": "/partners/sonatel-academy.webp"
       },
       {
         "organization": "OpenClassrooms",
         "role": "Certified mentoring",
-        "location": "Remote"
+        "location": "Remote",
+        "logo": "/partners/openclassrooms.webp"
       },
       {
         "organization": "SpringBoard",
         "role": "Mentoring",
-        "location": "Remote"
+        "location": "Remote",
+        "logo": "/partners/springboard.webp"
       },
       {
         "organization": "Edacy",
         "role": "Training",
-        "location": "Dakar, Senegal"
+        "location": "Dakar, Senegal",
+        "logo": "/partners/edacy.webp"
       },
       {
         "organization": "Force N",
         "role": "Mentoring",
-        "location": "Dakar, Senegal"
+        "location": "Dakar, Senegal",
+        "logo": "/partners/force-n.webp"
       }
     ]
   },
@@ -252,6 +258,54 @@
         "url": "https://dropcolis.ca"
       },
       {
+        "title": "CashGui",
+        "description": "Personal finance mobile app for the WAEMU region: account and expense tracking, budgeting, savings and a financial academy.",
+        "type": "mobile",
+        "techs": [
+          "Flutter",
+          "Firebase",
+          "Dart"
+        ],
+        "url": "https://cashgui.com",
+        "logo": "/projects/cashgui.svg"
+      },
+      {
+        "title": "CashGui Business",
+        "description": "Quotes, invoices and Wave / Orange Money payment tracking for entrepreneurs, with the real margin on every project.",
+        "type": "web",
+        "techs": [
+          "SaaS",
+          "Wave",
+          "Orange Money"
+        ],
+        "url": "https://business.cashgui.com",
+        "logo": "/projects/cashgui-business.svg"
+      },
+      {
+        "title": "eKer",
+        "description": "Real estate platform in Senegal: buy, sell and rent properties, with an interactive map and an agent directory.",
+        "type": "web",
+        "techs": [
+          "Next.js",
+          "Real estate"
+        ],
+        "url": "https://eker.luxe",
+        "logo": "/projects/eker.svg"
+      },
+      {
+        "title": "eKer Business",
+        "description": "Rental management software for agencies and landlords: rent collection, receipts and automatic reminders.",
+        "type": "web",
+        "techs": [
+          "SaaS",
+          "Wave",
+          "Orange Money",
+          "WhatsApp"
+        ],
+        "url": "https://business.eker.luxe",
+        "logo": "/projects/eker-business.svg"
+      },
+      {
         "title": "People Input / Zamani",
         "description": "Mobile money application in Niger",
         "type": "mobile",
@@ -272,18 +326,6 @@
           "PostgreSQL"
         ],
         "url": "https://endagrafsahel.org"
-      },
-      {
-        "title": "Cashgui",
-        "description": "Budget management mobile application",
-        "type": "mobile",
-        "techs": [
-          "Flutter",
-          "Firebase",
-          "Dart"
-        ],
-        "url": "https://cashgui.com",
-        "logo": "/projects/cashgui.svg"
       },
       {
         "title": "Sembass",

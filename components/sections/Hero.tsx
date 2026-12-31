@@ -38,7 +38,7 @@ export function Hero() {
         transition={{ duration: 0.8, delay: 0.6 }}
         className="absolute left-6 top-32 hidden font-display text-sm text-content-muted lg:block"
       >
-        2026
+        2027
       </motion.div>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
