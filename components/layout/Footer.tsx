@@ -6,7 +6,7 @@ import { Github, Linkedin, Twitter, Instagram } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 
 const socialLinks = [
-  { icon: Linkedin, href: "https://www.linkedin.com/in/ndongo-tonux-samb/", label: "LinkedIn" },
+  { icon: Linkedin, href: "https://www.linkedin.com/company/tonuxcorp/", label: "LinkedIn" },
   { icon: Github, href: "https://github.com/tonux", label: "GitHub" },
   { icon: Twitter, href: "https://twitter.com/tonux_samb", label: "Twitter" },
   { icon: Instagram, href: "https://www.instagram.com/tonuxsamb/", label: "Instagram" },
